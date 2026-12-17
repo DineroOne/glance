@@ -28,8 +28,8 @@ pages:
 
           - type: twitch-channels
             channels:
-              - alexhell37
               - petrenko_hq
+              - alexhell37
               - xboy36o
               - missmikkaa
 
@@ -41,6 +41,9 @@ pages:
               - type: lobsters
 
           - type: videos
+            title: Latest Videos
+            include-shorts: true
+            limit: 20
             channels:
               - UCXuqSBlHAE6Xw-yeJA0Tunw
               - UCR-DXc1voovS8nhAvccRZhg
