@@ -28,12 +28,10 @@ pages:
 
           - type: twitch-channels
             channels:
-              - theprimeagen
-              - j_blow
-              - giantwaffle
-              - cohhcarnage
-              - christitustech
-              - EJ_SA
+              - alexhell37
+              - petrenko_hq
+              - xboy36o
+              - missmikkaa
 
       - size: full
         widgets:
