@@ -46,6 +46,8 @@ pages:
             limit: 20
             channels:
               - UCwIfxljGCj8tulzXMVNFNsA
+              - UCt9SXdrwKnV_4WwRjUmHZsQ 
+              - UC1eFXmJNkjITxPFWTy6RsWg 
 
           - type: group
             widgets:
